@@ -92,14 +92,6 @@
 
 ---
 
-## 🔨 Building from Source
-
-1. Make sure **Python** is installed and available in `PATH` on Windows.
-2. Run [`build_exe.bat`](build_exe.bat) — it checks required files, installs any missing Python dependencies, and builds `dist\OmnifyPlus.exe` via `OmnifyPlus.spec`.
-3. *(Optional)* Compile [`installer.iss`](installer.iss) with **Inno Setup** to create `OmnifyPlus_Setup.exe` with desktop shortcut and `.torrent` / `magnet:` association options.
-
----
-
 ## 💬 Community & Feedback
 
 Want early release announcements, feature polls, or a place to report bugs?
