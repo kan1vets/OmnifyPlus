@@ -1,3 +1,5 @@
+<div align="center">
+
 <a href="README.md"><img src="https://img.shields.io/badge/Language-English-8B5CF6?style=flat-square" alt="English" /></a>
 <a href="README.ru.md"><img src="https://img.shields.io/badge/Язык-Русский-334155?style=flat-square" alt="Русский" /></a>
 
@@ -5,9 +7,7 @@
 
 <p><strong>All-in-one multi-cloud file manager, media downloader, torrent client &amp; preview hub for Windows</strong></p>
 
-<!-- Upload "Шапка GitHub EN.png" to GitHub and replace the src URL below -->
 <img width="1920" height="540" alt="banner" src="https://github.com/user-attachments/assets/77b33573-40de-491f-b008-ab6414794047" />
-
 
 <br />
 
@@ -103,4 +103,5 @@ Want early release announcements, feature polls, or a place to report bugs?
 ## 🚀 Author
 
 Developed by **Konstantin Kanivets** ([@kan1vets](https://github.com/kan1vets)).
+
 
