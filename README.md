@@ -6,7 +6,8 @@
 <p><strong>All-in-one multi-cloud file manager, media downloader, torrent client &amp; preview hub for Windows</strong></p>
 
 <!-- Upload "Шапка GitHub EN.png" to GitHub and replace the src URL below -->
-<img width="1920" height="540" alt="OmnifyPlus GitHub Banner" src="[https://github.com/user-attachments/assets/c45d3ac5-7b93-4456-8349-2fb15abd9a86](https://github.com/user-attachments/assets/e25844ed-5742-4884-b4df-bfea311f2520)" />
+<img width="1920" height="540" alt="banner" src="https://github.com/user-attachments/assets/77b33573-40de-491f-b008-ab6414794047" />
+
 
 <br />
 
