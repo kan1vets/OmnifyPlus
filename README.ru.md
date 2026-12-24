@@ -16,13 +16,12 @@
 </p>
 
 <p>
-  <a href="https://github.com/kan1vets/OmnifyPlus/releases/latest"><img src="https://img.shields.io/badge/⬇_СКАЧАТЬ_OMNIFY+-Последний_релиз-8B5CF6?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Omnify+" /></a>
-  <a href="https://t.me/OmnifyPlus"><img src="https://img.shields.io/badge/Telegram-Подписаться_на_канал-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Канал" /></a>
-  <a href="https://t.me/OmnifyPlusBot"><img src="https://img.shields.io/badge/Telegram_Бот-@OmnifyPlusBot-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white" alt="Бот Omnify+ Assistant" /></a>
+  <a href="https://github.com/kan1vets/OmnifyPlus/releases/latest/download/OmnifyPlus_Setup.exe"><img src="https://img.shields.io/badge/СКАЧАТЬ_OMNIFY%2B-8B5CF6?style=for-the-badge" alt="Скачать Omnify+" /></a>
+  <a href="https://t.me/OmnifyPlus"><img src="https://img.shields.io/badge/TELEGRAM_КАНАЛ-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Канал" /></a>
+  <a href="https://t.me/OmnifyPlusBot"><img src="https://img.shields.io/badge/TELEGRAM_БОТ-555555?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Бот" /></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Версия-v3.0.0-6366F1?style=flat-square" alt="Версия v3.0.0" />
   <img src="https://img.shields.io/badge/Платформа-Windows_x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows x64" />
   <img src="https://img.shields.io/badge/Язык-English_%7C_Русский-10B981?style=flat-square" alt="Двуязычный интерфейс" />
 </p>
@@ -31,7 +30,7 @@
 
 ---
 
-> 💡 **Быстрый старт:** Нажмите кнопку **«Скачать Omnify+»** выше и запустите установщик (`OmnifyPlus_Setup`) или исполняемый файл из последнего релиза. При установке можно сразу назначить Omnify+ приложением по умолчанию для `.torrent`-файлов и `magnet:`-ссылок. Встроенное автообновление (OTA) само сообщит о выходе новой версии.
+> 💡 **Быстрый старт:** Нажмите кнопку **«Скачать Omnify+»** выше — сразу начнётся загрузка установщика (`OmnifyPlus_Setup.exe`) из последнего релиза. Запустите его для установки: можно сразу назначить Omnify+ приложением по умолчанию для `.torrent`-файлов и `magnet:`-ссылок. Встроенное автообновление (OTA) само сообщит о выходе новой версии.
 >
 > 📢 **Следите за обновлениями:** Подпишитесь на наш **[Telegram-канал @OmnifyPlus](https://t.me/OmnifyPlus)** — там выходят анонсы релизов, чейнджлоги и принимаются идеи для новых функций.
 
@@ -104,3 +103,4 @@
 ## 🚀 Автор
 
 Разработано **Konstantin Kanivets** ([@kan1vets](https://github.com/kan1vets)).
+
