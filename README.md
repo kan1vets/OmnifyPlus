@@ -1,3 +1,4 @@
+<img width="1920" height="540" alt="%D0%A8%D0%B0%D0%BF%D0%BA%D0%B0%20GitHub%20EN" src="https://github.com/user-attachments/assets/e25844ed-5742-4884-b4df-bfea311f2520" />
 <div align="center">
 
 <a href="README.md"><img src="https://img.shields.io/badge/Language-English-8B5CF6?style=flat-square" alt="English" /></a>
