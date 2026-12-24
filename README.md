@@ -7,6 +7,7 @@
 
 <p><strong>All-in-one multi-cloud file manager, media downloader, torrent client &amp; preview hub for Windows</strong></p>
 
+<!-- Upload "Шапка GitHub EN.png" to GitHub and replace the src URL below -->
 <img width="1920" height="540" alt="OmnifyPlus GitHub Banner" src="https://github.com/user-attachments/assets/c45d3ac5-7b93-4456-8349-2fb15abd9a86" />
 
 <br />
@@ -16,13 +17,12 @@
 </p>
 
 <p>
-  <a href="https://github.com/kan1vets/OmnifyPlus/releases/latest"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_OMNIFY+-Latest_Release-8B5CF6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Omnify+" /></a>
-  <a href="https://t.me/OmnifyPlus"><img src="https://img.shields.io/badge/Telegram-Channel-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
-  <a href="https://t.me/OmnifyPlusBot"><img src="https://img.shields.io/badge/Telegram_Bot-@OmnifyPlusBot-0EA5E9?style=for-the-badge&logo=telegram&logoColor=white" alt="Omnify+ Assistant Bot" /></a>
+  <a href="https://github.com/kan1vets/OmnifyPlus/releases/latest/download/OmnifyPlus_Setup.exe"><img src="https://img.shields.io/badge/DOWNLOAD_OMNIFY%2B-8B5CF6?style=for-the-badge" alt="Download Omnify+" /></a>
+  <a href="https://t.me/OmnifyPlus"><img src="https://img.shields.io/badge/TELEGRAM_CHANNEL-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel" /></a>
+  <a href="https://t.me/OmnifyPlusBot"><img src="https://img.shields.io/badge/TELEGRAM_BOT-555555?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" /></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Version-v3.0.0-6366F1?style=flat-square" alt="Version v3.0.0" />
   <img src="https://img.shields.io/badge/Platform-Windows_x64-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows x64" />
   <img src="https://img.shields.io/badge/UI-English_%7C_Русский-10B981?style=flat-square" alt="Bilingual UI" />
 </p>
@@ -31,7 +31,7 @@
 
 ---
 
-> 💡 **Quick Start:** Click **Download Omnify+** above and run the installer (`OmnifyPlus_Setup`) or standalone executable from the latest release. The installer can optionally register Omnify+ as your default handler for `.torrent` files and `magnet:` links. Built-in OTA updates automatically notify you when a new version is released.
+> 💡 **Quick Start:** Click **Download Omnify+** above to start downloading the installer (`OmnifyPlus_Setup.exe`) from the latest release directly. Run it to install — you can optionally register Omnify+ as your default handler for `.torrent` files and `magnet:` links. Built-in OTA updates automatically notify you when a new version is released.
 >
 > 📢 **Stay Updated:** Join our **[Telegram channel @OmnifyPlus](https://t.me/OmnifyPlus)** for release announcements, changelogs, and feature requests.
 
@@ -104,3 +104,4 @@ Want early release announcements, feature polls, or a place to report bugs?
 ## 🚀 Author
 
 Developed by **Konstantin Kanivets** ([@kan1vets](https://github.com/kan1vets)).
+
